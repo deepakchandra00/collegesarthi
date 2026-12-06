@@ -1,0 +1,260 @@
+[
+  {
+    "file": "Overall-main.html",
+    "category": "Overall",
+    "kind": "main",
+    "rows": 100
+  },
+  {
+    "file": "Overall-band150.html",
+    "category": "Overall",
+    "kind": "band150",
+    "rows": 0
+  },
+  {
+    "file": "Overall-band200.html",
+    "category": "Overall",
+    "kind": "band200",
+    "rows": 0
+  },
+  {
+    "file": "Overall-all.html",
+    "category": "Overall",
+    "kind": "all",
+    "rows": 0
+  },
+  {
+    "file": "University-main.html",
+    "category": "University",
+    "kind": "main",
+    "rows": 600
+  },
+  {
+    "file": "University-band150.html",
+    "category": "University",
+    "kind": "band150",
+    "rows": 0
+  },
+  {
+    "file": "University-band200.html",
+    "category": "University",
+    "kind": "band200",
+    "rows": 0
+  },
+  {
+    "file": "College-main.html",
+    "category": "College",
+    "kind": "main",
+    "rows": 100
+  },
+  {
+    "file": "College-band150.html",
+    "category": "College",
+    "kind": "band150",
+    "rows": 0
+  },
+  {
+    "file": "College-band200.html",
+    "category": "College",
+    "kind": "band200",
+    "rows": 0
+  },
+  {
+    "file": "College-band300.html",
+    "category": "College",
+    "kind": "band300",
+    "rows": 0
+  },
+  {
+    "file": "College-all.html",
+    "category": "College",
+    "kind": "all",
+    "rows": 0
+  },
+  {
+    "file": "Research-main.html",
+    "category": "Research",
+    "kind": "main",
+    "rows": 50
+  },
+  {
+    "file": "Engineering-main.html",
+    "category": "Engineering",
+    "kind": "main",
+    "rows": 100
+  },
+  {
+    "file": "Engineering-band150.html",
+    "category": "Engineering",
+    "kind": "band150",
+    "rows": 0
+  },
+  {
+    "file": "Engineering-band200.html",
+    "category": "Engineering",
+    "kind": "band200",
+    "rows": 0
+  },
+  {
+    "file": "Engineering-band300.html",
+    "category": "Engineering",
+    "kind": "band300",
+    "rows": 0
+  },
+  {
+    "file": "Engineering-all.html",
+    "category": "Engineering",
+    "kind": "all",
+    "rows": 0
+  },
+  {
+    "file": "Management-main.html",
+    "category": "Management",
+    "kind": "main",
+    "rows": 100
+  },
+  {
+    "file": "Management-band150.html",
+    "category": "Management",
+    "kind": "band150",
+    "rows": 0
+  },
+  {
+    "file": "Management-all.html",
+    "category": "Management",
+    "kind": "all",
+    "rows": 0
+  },
+  {
+    "file": "Pharmacy-main.html",
+    "category": "Pharmacy",
+    "kind": "main",
+    "rows": 101
+  },
+  {
+    "file": "Pharmacy-band150.html",
+    "category": "Pharmacy",
+    "kind": "band150",
+    "rows": 0
+  },
+  {
+    "file": "Pharmacy-all.html",
+    "category": "Pharmacy",
+    "kind": "all",
+    "rows": 0
+  },
+  {
+    "file": "Medical-main.html",
+    "category": "Medical",
+    "kind": "main",
+    "rows": 50
+  },
+  {
+    "file": "Medical-all.html",
+    "category": "Medical",
+    "kind": "all",
+    "rows": 0
+  },
+  {
+    "file": "Dental-main.html",
+    "category": "Dental",
+    "kind": "main",
+    "rows": 41
+  },
+  {
+    "file": "Dental-all.html",
+    "category": "Dental",
+    "kind": "all",
+    "rows": 0
+  },
+  {
+    "file": "Law-main.html",
+    "category": "Law",
+    "kind": "main",
+    "rows": 40
+  },
+  {
+    "file": "Law-all.html",
+    "category": "Law",
+    "kind": "all",
+    "rows": 0
+  },
+  {
+    "file": "Architecture-main.html",
+    "category": "Architecture",
+    "kind": "main",
+    "rows": 40
+  },
+  {
+    "file": "Architecture-all.html",
+    "category": "Architecture",
+    "kind": "all",
+    "rows": 0
+  },
+  {
+    "file": "Agriculture-main.html",
+    "category": "Agriculture",
+    "kind": "main",
+    "rows": 40
+  },
+  {
+    "file": "Agriculture-all.html",
+    "category": "Agriculture",
+    "kind": "all",
+    "rows": 0
+  },
+  {
+    "file": "Innovation-main.html",
+    "category": "Innovation",
+    "kind": "main",
+    "rows": 10
+  },
+  {
+    "file": "Innovation-all.html",
+    "category": "Innovation",
+    "kind": "all",
+    "rows": 0
+  },
+  {
+    "file": "OPENUNIVERSITY-main.html",
+    "category": "OPENUNIVERSITY",
+    "kind": "main",
+    "rows": 0
+  },
+  {
+    "file": "OPENUNIVERSITY-all.html",
+    "category": "OPENUNIVERSITY",
+    "kind": "all",
+    "rows": 0
+  },
+  {
+    "file": "SKILLUNIVERSITY-main.html",
+    "category": "SKILLUNIVERSITY",
+    "kind": "main",
+    "rows": 3
+  },
+  {
+    "file": "SKILLUNIVERSITY-all.html",
+    "category": "SKILLUNIVERSITY",
+    "kind": "all",
+    "rows": 0
+  },
+  {
+    "file": "STATEPUBLICUNIVERSITY-main.html",
+    "category": "STATEPUBLICUNIVERSITY",
+    "kind": "main",
+    "rows": 50
+  },
+  {
+    "file": "SDGInstitutions-main.html",
+    "category": "SDGInstitutions",
+    "kind": "main",
+    "rows": 10
+  },
+  {
+    "file": "SDGInstitutions-all.html",
+    "category": "SDGInstitutions",
+    "kind": "all",
+    "rows": 0
+  }
+]

@@ -1,0 +1,138 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+// Universities & Colleges master table
+model College {
+  id             String    @id @default(cuid())
+  slug           String    @unique
+  name           String
+  aisheCode      String?   @unique // Official AISHE institutional code - master dedup key
+  type           String    // University | College | Standalone Institution
+  // University subtypes: Central, State Public, State Private, Deemed, Open
+  // College subtypes: Government, Private Aided, Private Unaided, Minority
+  category       String?   // IIT, NIT, IIIT, Government Engineering, Private Engineering, Medical, Management, Law, Arts & Science, Polytechnic...
+  streams        String    // comma-separated: Engineering,Medical,Management,Arts,Science,Commerce,Law,Pharmacy,Education,Nursing,Agriculture
+  established    Int?
+  university     String?   // affiliating university name
+  approvalBody    String?  // UGC, AICTE, MCI/NMC, BCI, NAAC...
+  accreditation  String?   // NAAC A++, NBA, ABET...
+  nirfRank       Int?
+  nirfScore      Float?    // NIRF 2025 score
+  nirfCategories String?   // e.g. "Overall:#2,Engineering:#1,Research:#5"
+  nirfParticipant Boolean  @default(false) // participated in NIRF 2025
+  teachingUpto   String?   // Bachelor's / Master's / Doctoral (UGC)
+  govtType       String?   // Government / Non-Government (UGC)
+  aidedStatus    String?   // Aided / Unaided / Government (UGC)
+  ugcStatus      String?   // 2(f) / 12B / 2(f) & 12B
+  fakeUniversity Boolean   @default(false) // on UGC's fake universities list
+  dataSource     String?   // UGC / NIRF / AISHE / Seed demo / AI extract
+
+  city           String
+  district       String?
+  state          String
+  // address, contact
+  address        String?
+  website        String?
+  phone          String?
+  email          String?
+  latitude       Float?
+  longitude      Float?
+
+  // Stats & scores
+  rating         Float?    // 0-5 user rating
+  reviewsCount   Int       @default(0)
+  feesMin        Int?      // annual fee range in INR
+  feesMax        Int?
+  examsAccepted  String?   // comma-separated: JEE Main,GATE,CAT,NEET,CLAT
+  campusSize     Int?      // acres
+  hostelAvailable Boolean  @default(false)
+
+  // AI pipeline fields
+  verified       Boolean   @default(false)
+  lastVerifiedAt DateTime?
+  completeness   Int       @default(0) // 0-100 profile completeness score
+  profileSummary String?   // rich description
+
+  imageUrl       String?
+  createdAt      DateTime  @default(now())
+  updatedAt      DateTime  @updatedAt
+
+  courses        Course[]
+  cutoffs        Cutoff[]
+  enquiries      Enquiry[]
+  facilities     Facility[]
+
+  @@index([state, type])
+  @@index([category])
+  @@index([name])
+}
+
+model Course {
+  id          String   @id @default(cuid())
+  collegeId   String
+  college     College  @relation(fields: [collegeId], references: [id], onDelete: Cascade)
+  name        String   // B.Tech Computer Science and Engineering
+  level       String   // UG | PG | Diploma | Doctoral
+  stream      String   // Engineering, Medical, Management...
+  duration    String?  // 4 Years
+  feesAnnual  Int?     // INR per year
+  seatsTotal  Int?
+  eligibility String?
+
+  // AI pipeline provenance
+  sourceUrl   String?
+  confidence  Int      @default(100) // 0-100
+
+  createdAt   DateTime @default(now())
+
+  @@index([collegeId])
+  @@index([stream])
+}
+
+model Cutoff {
+  id        String   @id @default(cuid())
+  collegeId String
+  college   College  @relation(fields: [collegeId], references: [id], onDelete: Cascade)
+  courseName String
+  exam      String   // JEE Main, TNEA, MHT-CET, NEET, KCET
+  year      Int
+  round     String?  // Round 1, Final Round
+  category  String?  // General, OBC, SC, ST, EWS
+  openingRank Int?
+  closingRank Int?
+  sourceUrl String?
+  confidence Int     @default(100)
+
+  @@index([collegeId, exam, year])
+}
+
+model Facility {
+  id        String  @id @default(cuid())
+  collegeId String
+  college   College @relation(fields: [collegeId], references: [id], onDelete: Cascade)
+  name      String  // Hostel, Library, Sports Complex, Wi-Fi Campus...
+
+  @@index([collegeId])
+}
+
+model Enquiry {
+  id        String   @id @default(cuid())
+  collegeId String
+  college   College  @relation(fields: [collegeId], references: [id], onDelete: Cascade)
+  name      String
+  email     String
+  phone     String
+  course    String?
+  message   String?
+  status    String   @default("new") // new, contacted, converted
+  createdAt DateTime @default(now())
+
+  @@index([collegeId])
+  @@index([status])
+}

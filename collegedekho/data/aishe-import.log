@@ -1,0 +1,5 @@
+Reading data/aishe-full.csv...
+Parsed 70011 data rows.
+
+Done: 69397 created, 0 updated, 614 skipped.
+Tip: re-run with --upsert to merge new data into existing colleges.

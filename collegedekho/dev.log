@@ -1,0 +1,192 @@
+
+> collegedekho@0.1.0 dev
+> next dev
+
+▲ Next.js 16.5.0 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://21.0.6.9:3000
+- Environments: .env
+✓ Ready in 266ms
+✓ Running next.config.ts took 35ms
+Attention: Next.js now collects completely anonymous telemetry regarding usage.
+This information is used to shape Next.js' roadmap and prioritize features.
+You can learn more, including how to opt-out if you'd not like to participate in this anonymous program, by visiting the following URL:
+https://nextjs.org/telemetry
+
+
+ GET / 200 in 413ms (next.js: 109ms, application-code: 304ms)
+⚠ Blocked cross-origin request to Next.js dev resource /__nextjs_original-stack-frames from "preview-chat-629e5dfe-337f-4477-b329-564a35f95b92.space-z.ai".
+Cross-origin access to Next.js dev resources is blocked by default for safety.
+
+To allow this host in development, add it to "allowedDevOrigins" in next.config.js and restart the dev server:
+
+// next.config.js
+module.exports = {
+  allowedDevOrigins: ['preview-chat-629e5dfe-337f-4477-b329-564a35f95b92.space-z.ai'],
+}
+
+Read more: https://nextjs.org/docs/app/api-reference/config/next-config-js/allowedDevOrigins
+ GET / 200 in 117ms (next.js: 1.3ms, application-code: 116ms)
+ GET / 200 in 276ms (next.js: 1.1ms, application-code: 275ms)
+ GET / 200 in 243ms (next.js: 1.1ms, application-code: 242ms)
+ GET / 200 in 94ms (next.js: 1.0ms, application-code: 93ms)
+ GET /colleges 200 in 39ms (next.js: 6ms, application-code: 33ms)
+⚠ Blocked cross-origin request to Next.js dev resource /__nextjs_font/geist-latin.woff2 from "preview-chat-629e5dfe-337f-4477-b329-564a35f95b92.space-z.ai".
+Cross-origin access to Next.js dev resources is blocked by default for safety.
+
+To allow this host in development, add it to "allowedDevOrigins" in next.config.js and restart the dev server:
+
+// next.config.js
+module.exports = {
+  allowedDevOrigins: ['preview-chat-629e5dfe-337f-4477-b329-564a35f95b92.space-z.ai'],
+}
+
+Read more: https://nextjs.org/docs/app/api-reference/config/next-config-js/allowedDevOrigins
+[browser] A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <HotReload globalError={[...]} webSocket={WebSocket} staticIndicatorState={{pathname:null, ...}}>
+      <AppDevOverlayErrorBoundary globalError={[...]}>
+        <ReplaySsrOnlyErrors>
+        <DevRootHTTPAccessFallbackBoundary>
+          <HTTPAccessFallbackBoundary notFound={<NotAllowedRootHTTPFallbackError>}>
+            <HTTPAccessFallbackErrorBoundary pathname="/" notFound={<NotAllowedRootHTTPFallbackError>} ...>
+              <RedirectBoundary>
+                <RedirectErrorBoundary router={{...}}>
+                  <Head>
+                  <__next_root_layout_boundary__>
+                    <SegmentViewNode type="layout" pagePath="layout.tsx">
+                      <SegmentTrieNode>
+                      <link>
+                      <script>
+                      <RootLayout>
+                        <html lang="en" className="geist_a715...">
+                          <body
+                            className="min-h-full flex flex-col"
+-                           __processed_a9a663db-660e-471f-b030-6731dda8cf9a__="true"
+-                           bis_status="ok"
+-                           bis_frame_id="3000"
+                          >
+                  ...
+ 
+ GET /shortlist 200 in 38ms (next.js: 5ms, application-code: 33ms)
+ GET /admin 200 in 37ms (next.js: 5ms, application-code: 32ms)
+ GET /api/colleges/suggest?q=iit 200 in 65ms (next.js: 37ms, application-code: 28ms)
+ GET /api/colleges?state=Maharashtra&discipline=Medical&page=1 200 in 50ms (next.js: 18ms, application-code: 31ms)
+ GET /api/colleges?stream=Medical&state=Maharashtra 200 in 31ms (next.js: 1.4ms, application-code: 29ms)
+ GET /api/colleges?nirfOnly=1&sort=nirf 200 in 58ms (next.js: 0.9ms, application-code: 57ms)
+ GET /colleges/indian-institute-of-technology-delhi 200 in 507ms (next.js: 316ms, application-code: 191ms)
+ GET / 200 in 123ms (next.js: 1.0ms, application-code: 122ms)
+ GET / 200 in 232ms (next.js: 1.1ms, application-code: 231ms)
+ GET / 200 in 201ms (next.js: 1.0ms, application-code: 200ms)
+[browser] A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <HotReload globalError={[...]} webSocket={WebSocket} staticIndicatorState={{pathname:null, ...}}>
+      <AppDevOverlayErrorBoundary globalError={[...]}>
+        <ReplaySsrOnlyErrors>
+        <DevRootHTTPAccessFallbackBoundary>
+          <HTTPAccessFallbackBoundary notFound={<NotAllowedRootHTTPFallbackError>}>
+            <HTTPAccessFallbackErrorBoundary pathname="/" notFound={<NotAllowedRootHTTPFallbackError>} ...>
+              <RedirectBoundary>
+                <RedirectErrorBoundary router={{...}}>
+                  <Head>
+                  <__next_root_layout_boundary__>
+                    <SegmentViewNode type="layout" pagePath="layout.tsx">
+                      <SegmentTrieNode>
+                      <link>
+                      <script>
+                      <RootLayout>
+                        <html lang="en" className="geist_a715...">
+                          <body
+                            className="min-h-full flex flex-col"
+-                           __processed_88d2174f-596e-4670-93de-355f1dc619e1__="true"
+-                           bis_status="ok"
+-                           bis_frame_id="3001"
+                          >
+                  ...
+ 
+ GET /api/colleges/suggest?q=sgvu 200 in 24ms (next.js: 1.4ms, application-code: 22ms)
+ GET /api/colleges/suggest?q=su 200 in 15ms (next.js: 0.9ms, application-code: 14ms)
+ GET /api/colleges/suggest?q=sure 200 in 14ms (next.js: 0.8ms, application-code: 13ms)
+ GET /api/colleges/suggest?q=suresh 200 in 14ms (next.js: 0.9ms, application-code: 13ms)
+ GET /api/colleges/suggest?q=suresh%20gya 200 in 15ms (next.js: 1.4ms, application-code: 14ms)
+ GET /colleges/suresh-gyan-vihar-university 200 in 46ms (next.js: 11ms, application-code: 36ms)
+ GET /colleges/suresh-gyan-vihar-university 200 in 38ms (next.js: 10ms, application-code: 28ms)
+ GET /colleges/suresh-gyan-vihar-university 200 in 44ms (next.js: 10ms, application-code: 34ms)
+ GET /colleges/suresh-gyan-vihar-university 200 in 34ms (next.js: 8ms, application-code: 26ms)
+ GET /colleges/suresh-gyan-vihar-university 200 in 42ms (next.js: 8ms, application-code: 34ms)
+ GET /colleges/suresh-gyan-vihar-university 200 in 34ms (next.js: 8ms, application-code: 27ms)
+ GET /colleges/suresh-gyan-vihar-university 200 in 50ms (next.js: 16ms, application-code: 34ms)
+ GET /colleges/suresh-gyan-vihar-university 200 in 26ms (next.js: 1.9ms, application-code: 24ms)
+ GET /colleges/suresh-gyan-vihar-university 200 in 37ms (next.js: 9ms, application-code: 28ms)
+ GET / 200 in 149ms (next.js: 1.0ms, application-code: 148ms)
+ GET / 200 in 107ms (next.js: 0.9ms, application-code: 106ms)
+ GET / 200 in 100ms (next.js: 1.0ms, application-code: 99ms)
+[browser] A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <HotReload globalError={[...]} webSocket={WebSocket} staticIndicatorState={{pathname:null, ...}}>
+      <AppDevOverlayErrorBoundary globalError={[...]}>
+        <ReplaySsrOnlyErrors>
+        <DevRootHTTPAccessFallbackBoundary>
+          <HTTPAccessFallbackBoundary notFound={<NotAllowedRootHTTPFallbackError>}>
+            <HTTPAccessFallbackErrorBoundary pathname="/" notFound={<NotAllowedRootHTTPFallbackError>} ...>
+              <RedirectBoundary>
+                <RedirectErrorBoundary router={{...}}>
+                  <Head>
+                  <__next_root_layout_boundary__>
+                    <SegmentViewNode type="layout" pagePath="layout.tsx">
+                      <SegmentTrieNode>
+                      <link>
+                      <script>
+                      <RootLayout>
+                        <html lang="en" className="geist_a715...">
+                          <body
+                            className="min-h-full flex flex-col"
+-                           __processed_a29c3f08-91f1-469a-bd2d-8e328800ef85__="true"
+-                           bis_status="ok"
+-                           bis_frame_id="3007"
+                          >
+                  ...
+ 
+✓ Compiled in 172ms
+ GET / 200 in 221ms (next.js: 2ms, application-code: 219ms)
+ GET /api/colleges 200 in 490ms (next.js: 1.1ms, application-code: 489ms)
+ GET /api/colleges?state=Maharashtra&stream=Medical 200 in 44ms (next.js: 0.8ms, application-code: 43ms)
+ GET / 200 in 117ms (next.js: 0.7ms, application-code: 116ms)
+ GET /colleges/government-polytechnic-diglipur 200 in 74ms (next.js: 6ms, application-code: 68ms)
+ GET / 200 in 300ms (next.js: 0.7ms, application-code: 299ms)
+ GET / 200 in 154ms (next.js: 1.0ms, application-code: 153ms)
+ GET / 200 in 184ms (next.js: 0.9ms, application-code: 183ms)
+ GET / 200 in 155ms (next.js: 0.8ms, application-code: 154ms)

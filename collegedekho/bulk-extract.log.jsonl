@@ -1,0 +1,157 @@
+{"id":"cmxarm0vv010aogdwa0isljps","name":"Indian Institute of Technology (Roorkee)","rank":1,"status":"website-found","url":"https://www.iitr.ac.in"}
+{"id":"cmxarm0vt00yxogdwgxams69o","name":"Saveetha Institute of Medical and Technical Sciences","rank":2,"status":"low-confidence","url":"http://www.saveetha.com","confidence":0,"courses":0}
+{"id":"cmxarm1gi069uogdwe10xpi9w","name":"Miranda House","rank":2,"status":"website-found","url":"https://www.mirandahouse.ac.in"}
+{"id":"cmxarm1yw0b5eogdw14nk8t4a","name":"Birla Institute of Technology & Science -Pilani","rank":2,"status":"website-found","url":"https://www.bits-pilani.ac.in"}
+{"id":"cmxarm1gi069uogdwe10xpi9w","name":"Miranda House","rank":2,"status":"low-confidence","url":"https://www.mirandahouse.ac.in","confidence":0,"courses":0}
+{"id":"cmxarm20g0bkeogdw26gjjebe","name":"ICAR - National Dairy Research Institute","rank":2,"status":"website-found","url":"https://ndri.res.in"}
+{"id":"cmxarm17x0486ogdw1apn6bvn","name":"Hindu College","rank":1,"status":"candidate-failed"}
+{"id":"cmxarm20g0bkeogdw26gjjebe","name":"ICAR - National Dairy Research Institute","rank":2,"status":"low-confidence","url":"https://ndri.res.in","confidence":40,"courses":3}
+{"id":"cmxarm11s02ikogdwidr4twus","name":"Christian Medical College","rank":3,"status":"website-found","url":"https://www.cmcvellore.ac.in"}
+{"id":"cmxarm0su00b7ogdw0t9zz8f9","name":"Panjab University","rank":3,"status":"low-confidence","url":"http://www.puchd.ac.in","confidence":0,"courses":0}
+{"id":"cmxarm17u045gogdwaausz4wl","name":"Hans Raj College","rank":3,"status":"website-found","url":"https://www.hansrajcollege.ac.in"}
+{"id":"cmxarm1yw0b5aogdwcydx7wlt","name":"Indian Institute of Technology Kharagpur","rank":3,"status":"candidate-failed"}
+{"id":"cmxarm1yw0b5dogdwuebd3cpa","name":"Manipal Academy of Higher Education-Manipal","rank":3,"status":"candidate-failed"}
+{"id":"cmxarm1yx0b6dogdwejd3rc6q","name":"Punjab Agricultural University","rank":3,"status":"candidate-failed"}
+{"id":"cmxarm1yw0b5iogdw0uywny19","name":"Post Graduate Institute of Medical Education and Research","rank":2,"status":"candidate-failed"}
+{"id":"cmxarm20a0bg0ogdwgfg09rul","name":"Indian Institute of Management Kozhikode","rank":3,"status":"website-found","url":"https://www.iimk.ac.in"}
+{"id":"cmxarm20e0bjdogdwetsk5rlc","name":"Maulana Azad Institute of Dental Sciences","rank":3,"status":"candidate-failed"}
+{"id":"cmxarm0vq00x5ogdwxhwb7xxl","name":"Jamia Hamdard","rank":1,"status":"low-confidence","url":"http://www.jamiahamdard.edu","confidence":0,"courses":0}
+{"id":"cmxarm20f0bjxogdwr00myldq","name":"Nalsar University of Law","rank":3,"status":"website-found","url":"https://www.nalsar.ac.in"}
+{"id":"cmxarm17u045gogdwaausz4wl","name":"Hans Raj College","rank":3,"status":"low-confidence","url":"https://www.hansrajcollege.ac.in","confidence":57,"courses":7}
+{"id":"cmxarm1yw0b5qogdwo0oqmcu0","name":"Jawaharlal Institute of Post Graduate Medical Education & Research","rank":4,"status":"candidate-failed"}
+{"id":"cmxarm1zx0b6yogdwsiuur5d0","name":"Indian Institute of Engineering Science and Technology, Shibpur","rank":4,"status":"candidate-failed"}
+{"id":"cmxarm20f0bjxogdwr00myldq","name":"Nalsar University of Law","rank":3,"status":"low-confidence","url":"https://www.nalsar.ac.in","confidence":40,"courses":6}
+{"id":"cmxarm1yw0b5pogdwnhriisow","name":"Andhra University, Visakhapatnam","rank":4,"status":"candidate-failed"}
+{"id":"cmxarm1zz0b8rogdw8wv5mfj1","name":"St. Stephens's College","rank":5,"status":"website-found","url":"https://www.ststephens.edu"}
+{"id":"cmxarm1zz0b8rogdw8wv5mfj1","name":"St. Stephens's College","rank":5,"status":"low-confidence","url":"https://www.ststephens.edu","confidence":0,"courses":0}
+{"id":"cmxarm20f0bjyogdwtld5bxsz","name":"The West Bengal National University of Juridical Sciences","rank":4,"status":"candidate-failed"}
+{"id":"cmxarm20g0bkfogdwswezqb64","name":"Indian Veterinary Research Institute, Izatnagar","rank":5,"status":"website-found","url":"https://www.ivri.nic.in"}
+{"id":"cmxarm1yx0b5uogdwsoru5pjz","name":"Cochin University of Science and Technology","rank":6,"status":"website-found","url":"https://www.cusat.ac.in"}
+{"id":"cmxarm20e0biwogdwc4rzhy8d","name":"Sanjay Gandhi Postgraduate Institute of Medical Sciences","rank":5,"status":"candidate-failed"}
+{"id":"cmxarm20a0bg2ogdws81cyhb8","name":"Indian Institute of Management, Mumbai","rank":6,"status":"candidate-failed"}
+{"id":"cmxarm20g0bk6ogdwma2c34ac","name":"Centre for Environmental Planning and Technology University","rank":6,"status":"candidate-failed"}
+{"id":"cmxarm1yw0b5cogdwg771wicp","name":"Indian Institute of Technology Hyderabad","rank":7,"status":"website-found","url":"https://www.iith.ac.in"}
+{"id":"cmxarm20a0bg1ogdwc13m9t0y","name":"Indian Institute of Management Lucknow","rank":5,"status":"website-found","url":"https://www.iiml.ac.in"}
+{"id":"cmxarm1yx0b5uogdwsoru5pjz","name":"Cochin University of Science and Technology","rank":6,"status":"low-confidence","url":"https://www.cusat.ac.in","confidence":40,"courses":9}
+{"id":"cmxarm1yw0b5fogdw9b1n4cw5","name":"Homi Bhabha National Institute","rank":7,"status":"candidate-failed"}
+{"id":"cmxarm1yw0b5jogdwqmz36dcj","name":"National Institute of Technology Rourkela","rank":7,"status":"website-found","url":"https://www.nitrkl.ac.in"}
+{"id":"cmxarm1yw0b5cogdwg771wicp","name":"Indian Institute of Technology Hyderabad","rank":7,"status":"low-confidence","url":"https://www.iith.ac.in","confidence":40,"courses":5}
+{"id":"cmxarm1yx0b5zogdwen7ixfmk","name":"National Institute of Mental Health & Neuro Sciences, Bangalore","rank":7,"status":"website-found","url":"https://nimhans.ac.in"}
+{"id":"cmxarm1yx0b6iogdwble2sl6k","name":"Tamil Nadu Agricultural University","rank":6,"status":"candidate-failed"}
+{"id":"cmxarm1yx0b5zogdwen7ixfmk","name":"National Institute of Mental Health & Neuro Sciences, Bangalore","rank":7,"status":"low-confidence","url":"https://nimhans.ac.in","confidence":0,"courses":0}
+{"id":"cmxarm20a0bg3ogdwi5a8gtpb","name":"Indian Institute of Management Calcutta","rank":7,"status":"website-found","url":"https://www.iimcal.ac.in"}
+{"id":"cmxarm1yx0b6eogdweksxryut","name":"King George`s Medical University","rank":7,"status":"candidate-failed"}
+{"id":"cmxarm1yw0b5bogdwhwydjl8w","name":"Indian Institute of Technology Guwahati","rank":8,"status":"website-found","url":"https://www.iitg.ac.in"}
+{"id":"cmxarm20g0bk7ogdwy3alft7v","name":"School of Planning and Architecture New Delhi","rank":8,"status":"website-found","url":"https://spa.ac.in"}
+{"id":"cmxarm20a0bg4ogdwcmkd32mz","name":"Indian Institute of Management Indore","rank":8,"status":"website-found","url":"https://www.iimidr.ac.in"}
+{"id":"cmxarm1yx0b5yogdw8y7qbugc","name":"University of Kashmir","rank":8,"status":"candidate-failed"}
+{"id":"cmxarm0sl005aogdwhhkwkii5","name":"Gauhati University","rank":9,"status":"low-confidence","url":"http://www.gauhati.ac.in","confidence":40,"courses":1}
+{"id":"cmxarm2060bdhogdwzbkaso90","name":"Academy of Scientific and Innovative Research","rank":9,"status":"candidate-failed"}
+{"id":"cmxarm20a0bg5ogdwc5m7g3sa","name":"Management Development Institute","rank":9,"status":"candidate-failed"}
+{"id":"cmxarm1zx0b6xogdwjoefrz8o","name":"G.B. Pant Universtiy of Agriculture and Technology, Pantnagar","rank":9,"status":"website-found","url":"https://www.gbpuat.ac.in"}
+{"id":"cmxarm0vt00z2ogdwx7tv5k1b","name":"Siksha 'O' Anusandhan","rank":9,"status":"low-confidence","url":"https://www.soa.ac.in/","confidence":0,"courses":0}
+{"id":"cmxarm1yw0b5hogdwftxf7hn4","name":"Indian Institute of Technology (Banaras Hindu University) Varanasi","rank":10,"status":"website-found","url":"https://www.iitbhu.ac.in"}
+{"id":"cmxarm1yx0b6gogdwr0jtl1qp","name":"Visvesvaraya National Institute of Technology, Nagpur","rank":10,"status":"website-found","url":"https://vnit.ac.in"}
+{"id":"cmxarm20a0bg6ogdw0dnfbz35","name":"XLRI - Xavier School of Management","rank":10,"status":"website-found","url":"https://www.xlri.ac.in"}
+{"id":"cmxarm20g0bk8ogdwct9b8dkv","name":"School of Planning and Architecture Bhopal","rank":11,"status":"website-found","url":"https://spa.ac.in"}
+{"id":"cmxarm1yx0b6aogdw8kjvxc69","name":"All India Institute of Medical Sciences Rishikesh","rank":13,"status":"website-found","url":"https://www.aiims.edu"}
+{"id":"cmxarm20e0biyogdwib5snzvi","name":"All India Institute of Medical Sciences Bhubaneswar","rank":14,"status":"website-found","url":"https://www.aiims.edu"}
+{"id":"cmxarm1zx0b6uogdw5yl0b1uw","name":"Chaudhary Charan Singh Haryana Agricultural University","rank":10,"status":"candidate-failed"}
+{"id":"cmxarm1dv05s4ogdwyblhgz47","name":"Madras Christian College","rank":16,"status":"website-found","url":"https://www.mcc.edu.in"}
+{"id":"cmxarm2000b8xogdwxioar7ct","name":"Ramakrishna Mission Vidyamandira","rank":19,"status":"candidate-failed"}
+{"id":"cmxarm1yy0b6pogdwxuwpl9uy","name":"All India Institute of Medical Sciences Jodhpur","rank":19,"status":"website-found","url":"https://www.aiims.edu"}
+{"id":"cmxarm0vt00z9ogdw59zz1z5k","name":"Sri Ramachandra Institute of Higher Education and Research","rank":13,"status":"low-confidence","url":"https://www.sriramachandra.edu.in/","confidence":0,"courses":0}
+{"id":"cmxarm0st00akogdwkk7nqw37","name":"National Law University","rank":15,"status":"applied","url":"http://www.nluo.ac.in","confidence":70,"courses":8,"withFees":0}
+{"id":"cmxarm0u700idogdwccisp8ul","name":"Chandigarh University","rank":14,"status":"applied","url":"http://www.cuchd.in","confidence":70,"courses":12,"withFees":0}
+{"id":"cmxarm0u700ihogdwvhiputmf","name":"Chitkara University","rank":16,"status":"applied","url":"http://www.chitkara.edu.in","confidence":70,"courses":20,"withFees":0}
+{"id":"cmxarm0vr00xwogdwoenkfy25","name":"Meenakshi Academy of Higher Education and Research","rank":16,"status":"low-confidence","url":"https://maher.ac.in/","confidence":48,"courses":12}
+{"id":"cmxarm0si003fogdww6m5pces","name":"Chanakya National Law University","rank":17,"status":"applied","url":"http://www.cnlu.ac.in","confidence":70,"courses":7,"withFees":0}
+{"id":"cmxarm0vu00zgogdwhm09nrek","name":"Tata Institute of Fundamental Research","rank":17,"status":"low-confidence","url":"https://www.tifr.res.in/","confidence":0,"courses":0}
+{"id":"cmxarm0vp00vzogdwd64a900a","name":"Datta Meghe Institute of Higher Education and Research","rank":20,"status":"thin-page","url":"http://www.dmimsu.edu.in"}
+{"id":"cmxarm0w1015eogdwz8htpjri","name":"Acharya Narendra Dev College","rank":21,"status":"website-found","url":"https://www.andcollege.du.ac.in"}
+{"id":"cmxarm20a0bgeogdwo6vovf2w","name":"Indian Institute of Management Udaipur","rank":21,"status":"candidate-failed"}
+{"id":"cmxarm0w1015eogdwz8htpjri","name":"Acharya Narendra Dev College","rank":21,"status":"low-confidence","url":"https://www.andcollege.du.ac.in","confidence":40,"courses":14}
+{"id":"cmxarm0sq008sogdwy27il2kf","name":"Madan Mohan Malaviya University of Technology","rank":23,"status":"low-confidence","url":"http://www.mmmut.ac.in","confidence":40,"courses":39}
+{"id":"cmxarm2000b8zogdwe2993lah","name":"Ramakrishna Mission Residential College","rank":24,"status":"candidate-failed"}
+{"id":"cmxarm1yy0b6oogdwfabed2ky","name":"All India Institute of Medical Sciences Bhopal","rank":25,"status":"website-found","url":"https://www.aiims.edu"}
+{"id":"cmxarm1yy0b6oogdwfabed2ky","name":"All India Institute of Medical Sciences Bhopal","rank":25,"status":"low-confidence","url":"https://www.aiims.edu","confidence":0,"courses":0}
+{"id":"cmxarm0sl005kogdwz7r3prn3","name":"Gujarat University","rank":25,"status":"low-confidence","url":"https://www.gujaratuniversity.ac.in/","confidence":0,"courses":0}
+{"id":"cmxarm0se000gogdwa781kxbl","name":"Central University of Rajasthan","rank":27,"status":"low-confidence","url":"http://www.curaj.ac.in","confidence":40,"courses":1}
+{"id":"cmxarm0st00alogdw39f1vfkp","name":"National Law University","rank":2,"status":"error","error":"HTTP 403"}
+{"id":"cmxarm1yw0b5sogdwgnk5gwul","name":"National Institute of Technology Calicut","rank":2,"status":"website-found","url":"https://www.nitc.ac.in"}
+{"id":"cmxarm0vq00wnogdw3rrhetum","name":"Indian Agricultural Research Institute","rank":1,"status":"low-confidence","url":"http://www.iari.res.in","confidence":40,"courses":3}
+{"id":"cmxarm0vp00w5ogdwyth2uf0w","name":"Dr. D.Y. Patil Vidyapeeth","rank":4,"status":"error","error":"HTTP 403"}
+{"id":"cmxarm1c30560ogdw17t8kqj9","name":"Kirori Mal College","rank":4,"status":"no-website"}
+{"id":"cmxarm20c0bhlogdw8vs9p7qa","name":"JSS College of Pharmacy","rank":4,"status":"no-website"}
+{"id":"cmxarm1yw0b5sogdwgnk5gwul","name":"National Institute of Technology Calicut","rank":2,"status":"applied","url":"https://www.nitc.ac.in","confidence":70,"courses":10,"withFees":0}
+{"id":"cmxarm0sf001eogdw5n9h13bv","name":"University of Delhi","rank":5,"status":"error","error":"fetch failed"}
+{"id":"cmxarm0sp007uogdwue573bbv","name":"Kerala University","rank":5,"status":"error","error":"fetch failed"}
+{"id":"cmxarm20c0bhmogdw9uo9o2re","name":"National Institute of Pharmaceutical Education and Research Hyderabad","rank":5,"status":"no-website"}
+{"id":"cmxarm20f0bjeogdwii316067","name":"Manipal College of Dental Sciences, Manipal","rank":5,"status":"no-website"}
+{"id":"cmxarm0vq00wyogdwa4b9rg5k","name":"Institute of Chemical Technology","rank":6,"status":"error","error":"HTTP 403"}
+{"id":"cmxarm1l807oqogdw1wntehrn","name":"Rama Krishna Mission Vivekananda Centenary College","rank":6,"status":"candidate-failed"}
+{"id":"cmxarm20f0bjfogdwa4oklrry","name":"A.B.Shetty Memorial Institute of Dental Sciences","rank":6,"status":"no-website"}
+{"id":"cmxarm1yy0b6kogdwsaom1pk8","name":"Sher-e-Kashmir University of Agricultural Science and Technology of Kashmir","rank":7,"status":"no-website"}
+{"id":"cmxarm0sl005hogdwjarmnvm1","name":"Gujarat National Law University","rank":5,"status":"error","error":"fetch failed"}
+{"id":"cmxarm20c0bhnogdwi50yin1x","name":"JSS College of Pharmacy","rank":7,"status":"no-website"}
+{"id":"cmxarm20f0bjzogdww8yhwshl","name":"Symbiosis Law School, Pune","rank":7,"status":"no-website"}
+{"id":"cmxarm1zz0b8sogdwz4w2w7fx","name":"Atma Ram Sanatan Dharm College","rank":7,"status":"candidate-failed"}
+{"id":"cmxarm1vq0a6jogdwt9eyge1j","name":"St. Xavier s College","rank":8,"status":"no-website"}
+{"id":"cmxarm20c0bhoogdwh0l4nw8h","name":"Manipal College of Pharmaceutical Sciences, Manipal","rank":8,"status":"no-website"}
+{"id":"cmxarm20f0bjgogdwjyl6p2p8","name":"SRM Dental College","rank":8,"status":"no-website"}
+{"id":"cmxarm20g0bkgogdw98ichcxp","name":"Central Institute of Fisheries Education, Fisheries University","rank":8,"status":"no-website"}
+{"id":"cmxarm1zz0b8togdw9449xb55","name":"PSGR Krishnammal College for Women","rank":9,"status":"website-found","url":"https://psgrkcw.ac.in"}
+{"id":"cmxarm1zz0b8togdw9449xb55","name":"PSGR Krishnammal College for Women","rank":9,"status":"low-confidence","url":"https://psgrkcw.ac.in","confidence":0,"courses":0}
+{"id":"cmxarm20c0bhpogdwdpfx2vkh","name":"National Institute of Pharmaceutical Education and Research, Mohali","rank":9,"status":"no-website"}
+{"id":"cmxarm0sh002oogdwttibg4jo","name":"Bharathiar University","rank":10,"status":"error","error":"fetch failed"}
+{"id":"cmxarm0vo00vdogdwkxs3nalq","name":"Amrita Vishwa Vidyapeetham","rank":8,"status":"unparseable","url":"http://www.amrita.edu"}
+{"id":"cmxarm1zz0b8uogdwgalflcs8","name":"PSG College of Arts and Science","rank":10,"status":"website-found","url":"https://www.psgcas.ac.in"}
+{"id":"cmxarm1zz0b8uogdwgalflcs8","name":"PSG College of Arts and Science","rank":10,"status":"low-confidence","url":"https://www.psgcas.ac.in","confidence":0,"courses":0}
+{"id":"cmxarm20e0bixogdwygo34a7k","name":"Kasturba Medical College, Manipal","rank":10,"status":"no-website"}
+{"id":"cmxarm20f0bjhogdw12fkrw85","name":"JSS Dental College and Hospital","rank":10,"status":"no-website"}
+{"id":"cmxarm1yx0b5vogdwpk0mowm3","name":"Shanmugha Arts Science Technology & Research Academy","rank":11,"status":"no-website"}
+{"id":"cmxarm1yy0b6logdwmesk8yq7","name":"SVKM`s Narsee Monjee Institute of Management Studies","rank":11,"status":"candidate-failed"}
+{"id":"cmxarm0vt00yrogdw09748wwl","name":"S.R.M Institute of Science and Technology","rank":10,"status":"low-confidence","url":"http://www.srmist.edu.in","confidence":40,"courses":16}
+{"id":"cmxarm1zx0b7eogdw0ruavqri","name":"University of Agricultural Sciences, Bangalore","rank":11,"status":"no-website"}
+{"id":"cmxarm20a0bg7ogdwetms9622","name":"Symbiosis Institute of Business Management","rank":11,"status":"no-website"}
+{"id":"cmxarm20f0bjiogdwo8vu7zxs","name":"Manipal College of Dental Sciences, Mangalore","rank":11,"status":"no-website"}
+{"id":"cmxarm2000b8vogdw9ngykba0","name":"Sri Venkateswara College","rank":11,"status":"website-found","url":"https://www.svc.ac.in"}
+{"id":"cmxarm2000b8vogdw9ngykba0","name":"Sri Venkateswara College","rank":11,"status":"applied-verified","url":"https://www.svc.ac.in","confidence":95,"courses":7,"withFees":7}
+{"id":"cmxarm1kz07hhogdw2n67zj5l","name":"Rajagiri College of Social Sciences","rank":12,"status":"no-website"}
+{"id":"cmxarm1yw0b5gogdwef28ttnl","name":"Indian Institute of Technology Indore","rank":12,"status":"no-website"}
+{"id":"cmxarm1yx0b65ogdwi5h8but1","name":"Babasheb Bhimrao Ambedkar University","rank":12,"status":"no-website"}
+{"id":"cmxarm0ss00aaogdwfu57jw2t","name":"Mumbai University","rank":12,"status":"error","error":"fetch failed"}
+{"id":"cmxarm1zy0b7qogdwgiygordq","name":"Kerala Agricultural University, Thrissur","rank":12,"status":"no-website"}
+{"id":"cmxarm20c0bhqogdwfnil9oxs","name":"National Institute of Pharmaceutical Education and Research Guwahati","rank":12,"status":"no-website"}
+{"id":"cmxarm20f0bjjogdwtcb71vov","name":"Postgraduate Institute of Dental Sciences","rank":12,"status":"no-website"}
+{"id":"cmxarm1yx0b69ogdwolelbw6u","name":"Malaviya National Institute of Technology","rank":12,"status":"website-found","url":"https://www.mnit.ac.in"}
+{"id":"cmxarm0ue00msogdwwf4kb48q","name":"Lovely Professional University","rank":13,"status":"applied","url":"http://www.lpu.in","confidence":70,"courses":17,"withFees":0}
+{"id":"cmxarm1zx0b77ogdwmdmi2s7v","name":"National Institute of Technology Patna","rank":13,"status":"no-website"}
+{"id":"cmxarm2000b8wogdwfwbz3uwc","name":"Deshbandhu College","rank":13,"status":"no-website"}
+{"id":"cmxarm2070be0ogdw0t2sftkb","name":"National Institute of Food Technology, Entrepreneurship and Management - Thanjavur (NIFTEM - Thanjavur)","rank":13,"status":"no-website"}
+{"id":"cmxarm1yx0b69ogdwolelbw6u","name":"Malaviya National Institute of Technology","rank":12,"status":"low-confidence","url":"https://www.mnit.ac.in","confidence":40,"courses":14}
+{"id":"cmxarm0vr00xcogdwwf0v9epa","name":"Kalinga Institute of Industrial Technology","rank":14,"status":"error","error":"HTTP 403"}
+{"id":"cmxarm1zy0b7jogdwvo97gbtc","name":"Dr Rajendra Prasad Central Agricultural University, Samastipur","rank":14,"status":"no-website"}
+{"id":"cmxarm0si003bogdweeh7jip5","name":"Calcutta University","rank":15,"status":"error","error":"HTTP 403"}
+{"id":"cmxarm1jk074yogdw719rj7pk","name":"Presidency College","rank":15,"status":"website-found","url":"https://www.presidencycollege.ac.in"}
+{"id":"cmxarm0sf001nogdw5suxuf2g","name":"Alagappa University","rank":14,"status":"low-confidence","url":"https://www.alagappauniversity.ac.in/","confidence":0,"courses":0}
+{"id":"cmxarm1yw0b5kogdwu618m9nq","name":"Indian Institute of Technology (Indian School of Mines)","rank":15,"status":"no-website"}
+{"id":"cmxarm2070bdwogdwd3wmd43r","name":"College of Engineering Trivandrum","rank":15,"status":"no-website"}
+{"id":"cmxarm20a0bg8ogdwsqczjcd8","name":"Indian Institute of Management Raipur","rank":15,"status":"no-website"}
+{"id":"cmxarm0sh002pogdwaui9n8rm","name":"Bharathidasan University","rank":16,"status":"error","error":"fetch failed"}
+{"id":"cmxarm0sh002uogdwzxj9j9xe","name":"Bidhan Chandra Krishi Vishwavidyalaya","rank":16,"status":"error","error":"HTTP 403"}
+{"id":"cmxarm1zx0b72ogdwok1w59zt","name":"Madras Medical College & Government General Hospital, Chennai","rank":16,"status":"no-website"}
+{"id":"cmxarm20a0bg9ogdw8gzctqku","name":"Indian Institute of Management Tiruchirappalli","rank":16,"status":"no-website"}
+{"id":"cmxarm20f0bk0ogdwpvebcwcy","name":"Dr. B. R. Ambedkar College of Law","rank":16,"status":"no-website"}
+{"id":"cmxarm0vv010eogdw55zm4xaf","name":"Maulana Azad National Institute of Technology","rank":17,"status":"no-website"}
+{"id":"cmxarm1yx0b6bogdw8sk0sxgl","name":"Mahatma Gandhi University, Kottayam","rank":17,"status":"no-website"}
+{"id":"cmxarm20a0bgaogdwjie1zbmj","name":"Indian Institute of Foreign Trade","rank":17,"status":"no-website"}
+{"id":"cmxarm20c0bhrogdwjurcfmv5","name":"National Institute of Pharmaceutical Education and Research Raebareli","rank":17,"status":"no-website"}
+{"id":"cmxarm20e0bizogdwsirilz04","name":"Sree Chitra Tirunal Institute for Medical Sciences and Technology, Thiruvananthapuram","rank":17,"status":"no-website"}
+{"id":"cmxarm1yx0b61ogdwpadc0cuw","name":"UPES","rank":18,"status":"no-website"}
+{"id":"cmxarm1yx0b64ogdwsg2jlng1","name":"University of Madras","rank":18,"status":"no-website"}
+{"id":"cmxarm20a0bgbogdws21wufxr","name":"Indian Institute of Management Ranchi","rank":18,"status":"no-website"}
+{"id":"cmxarm20g0bkhogdwfbps9hwg","name":"Assam Agricultural University, Jorhat","rank":18,"status":"no-website"}
+{"id":"cmxarm0sn006fogdwyhmp76jh","name":"Indraprastha Institute of Information Technology","rank":19,"status":"error","error":"fetch failed"}
+{"id":"cmxarm1gs06hpogdwj66pnl5h","name":"Nair Hospital Dental College","rank":19,"status":"no-website"}
+{"id":"cmxarm1jk074yogdw719rj7pk","name":"Presidency College","rank":15,"status":"applied","url":"https://www.presidencycollege.ac.in","confidence":70,"courses":8,"withFees":0}
