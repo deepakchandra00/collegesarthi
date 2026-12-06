@@ -9,10 +9,10 @@ export async function GET(req: NextRequest) {
   const colleges = await prisma.college.findMany({
     where: {
       OR: [
-        { name: { contains: q } },
-        { city: { contains: q } },
-        { state: { contains: q } },
-        { category: { contains: q } },
+        { name: { contains: q, mode: "insensitive" } },
+        { city: { contains: q, mode: "insensitive" } },
+        { state: { contains: q, mode: "insensitive" } },
+        { category: { contains: q, mode: "insensitive" } },
       ],
     },
     take: 8,

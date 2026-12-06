@@ -1,6 +1,6 @@
 "use client";
 
-import { useCallback, useEffect, useMemo, useState } from "react";
+import { Suspense, useCallback, useEffect, useMemo, useState } from "react";
 import { useSearchParams, useRouter } from "next/navigation";
 import CollegeCard, { CollegeCardData } from "@/components/CollegeCard";
 
@@ -33,6 +33,20 @@ const FEE_BUCKETS = [
 ];
 
 export default function CollegesPage() {
+  return (
+    <Suspense
+      fallback={
+        <div className="max-w-7xl mx-auto px-4 py-10 text-sm text-slate-500">
+          Loading colleges...
+        </div>
+      }
+    >
+      <CollegesContent />
+    </Suspense>
+  );
+}
+
+function CollegesContent() {
   const sp = useSearchParams();
   const router = useRouter();
 

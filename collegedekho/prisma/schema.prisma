@@ -3,7 +3,7 @@ generator client {
 }
 
 datasource db {
-  provider = "sqlite"
+  provider = "postgresql"
   url      = env("DATABASE_URL")
 }
 
@@ -126,7 +126,7 @@ model Enquiry {
   collegeId String
   college   College  @relation(fields: [collegeId], references: [id], onDelete: Cascade)
   name      String
-  email     String
+  email     String?
   phone     String
   course    String?
   message   String?

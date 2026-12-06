@@ -3,6 +3,8 @@ import { prisma } from "@/lib/prisma";
 import CollegeCard from "@/components/CollegeCard";
 import HeroSearch from "@/components/HeroSearch";
 
+export const dynamic = "force-dynamic";
+
 const STREAMS = [
   { name: "Engineering", icon: "⚙️", courses: "B.Tech, M.Tech, Diploma" },
   { name: "Medical", icon: "🩺", courses: "MBBS, BDS, B.Sc Nursing" },

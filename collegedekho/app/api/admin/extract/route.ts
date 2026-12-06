@@ -1,5 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 import ZAI from "z-ai-web-dev-sdk";
+import { requireAdmin } from "@/lib/admin-auth";
 
 /**
  * POST /api/admin/extract
@@ -71,6 +72,9 @@ function safeParseJson(text: string): any | null {
 }
 
 export async function POST(req: NextRequest) {
+  const authError = requireAdmin(req);
+  if (authError) return authError;
+
   const body = await req.json().catch(() => null);
   const url = body?.url as string | undefined;
 

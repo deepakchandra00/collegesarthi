@@ -1,5 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 import { prisma } from "@/lib/prisma";
+import { requireAdmin } from "@/lib/admin-auth";
 
 // POST /api/enquiries - create a lead (admission enquiry)
 export async function POST(req: NextRequest) {
@@ -36,7 +37,10 @@ export async function POST(req: NextRequest) {
 }
 
 // GET /api/enquiries - admin: list enquiries
-export async function GET() {
+export async function GET(req: NextRequest) {
+  const authError = requireAdmin(req);
+  if (authError) return authError;
+
   const enquiries = await prisma.enquiry.findMany({
     orderBy: { createdAt: "desc" },
     take: 200,

@@ -25,18 +25,18 @@ export async function GET(req: NextRequest) {
 
   if (q) {
     where.OR = [
-      { name: { contains: q } },
-      { city: { contains: q } },
-      { state: { contains: q } },
-      { category: { contains: q } },
-      { university: { contains: q } },
+      { name: { contains: q, mode: "insensitive" } },
+      { city: { contains: q, mode: "insensitive" } },
+      { state: { contains: q, mode: "insensitive" } },
+      { category: { contains: q, mode: "insensitive" } },
+      { university: { contains: q, mode: "insensitive" } },
     ];
   }
   if (type) where.type = type;
   if (category) where.category = category;
   if (state) where.state = state;
-  if (stream) where.streams = { contains: stream };
-  if (exam) where.examsAccepted = { contains: exam };
+  if (stream) where.streams = { contains: stream, mode: "insensitive" };
+  if (exam) where.examsAccepted = { contains: exam, mode: "insensitive" };
   if (nirfOnly) where.nirfRank = { not: null };
   if (hostelOnly) where.hostelAvailable = true;
   if (minRating) where.rating = { gte: minRating };

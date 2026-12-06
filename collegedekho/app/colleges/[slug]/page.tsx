@@ -5,6 +5,8 @@ import { feeRange, formatINR, initials, avatarGradient } from "@/lib/format";
 import EnquiryForm from "@/components/EnquiryForm";
 import CourseTabs from "@/components/CourseTabs";
 
+export const dynamic = "force-dynamic";
+
 export default async function CollegeDetailPage({
   params,
 }: {

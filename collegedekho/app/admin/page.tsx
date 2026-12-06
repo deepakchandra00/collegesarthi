@@ -19,28 +19,80 @@ type AdminCollege = {
 type Stats = { totalColleges: number; totalCourses: number; verifiedCount: number; enquiryCount: number };
 
 export default function AdminPage() {
+  const [authChecked, setAuthChecked] = useState(false);
+  const [authenticated, setAuthenticated] = useState(false);
+  const [password, setPassword] = useState("");
+  const [authError, setAuthError] = useState("");
+  const [loggingIn, setLoggingIn] = useState(false);
+
   const [colleges, setColleges] = useState<AdminCollege[]>([]);
   const [stats, setStats] = useState<Stats | null>(null);
   const [q, setQ] = useState("");
   const [loading, setLoading] = useState(true);
   const [extractFor, setExtractFor] = useState<AdminCollege | null>(null);
 
+  useEffect(() => {
+    fetch("/api/admin/login")
+      .then((res) => {
+        setAuthenticated(res.ok);
+      })
+      .catch(() => setAuthenticated(false))
+      .finally(() => setAuthChecked(true));
+  }, []);
+
+  const handleLogin = async (e: React.FormEvent) => {
+    e.preventDefault();
+    setLoggingIn(true);
+    setAuthError("");
+    try {
+      const res = await fetch("/api/admin/login", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ password }),
+      });
+      const data = await res.json().catch(() => ({}));
+      if (!res.ok) {
+        setAuthError(data.error || "Login failed");
+        return;
+      }
+      setAuthenticated(true);
+      setPassword("");
+    } catch {
+      setAuthError("Network error while logging in");
+    } finally {
+      setLoggingIn(false);
+    }
+  };
+
+  const handleLogout = async () => {
+    await fetch("/api/admin/login", { method: "DELETE" });
+    setAuthenticated(false);
+    setColleges([]);
+    setStats(null);
+  };
+
   const load = useCallback(async () => {
+    if (!authenticated) return;
     setLoading(true);
     try {
       const res = await fetch(`/api/admin/colleges?q=${encodeURIComponent(q)}`);
+      if (res.status === 401) {
+        setAuthenticated(false);
+        return;
+      }
       const data = await res.json();
       setColleges(data.colleges || []);
       setStats(data.stats || null);
     } finally {
       setLoading(false);
     }
-  }, [q]);
+  }, [q, authenticated]);
 
   useEffect(() => {
+    if (!authenticated) return;
     const t = setTimeout(load, 250);
     return () => clearTimeout(t);
-  }, [load]);
+  }, [load, authenticated]);
 
   const markVerified = async (id: string) => {
     await fetch(`/api/admin/colleges/${id}`, {
@@ -50,6 +102,45 @@ export default function AdminPage() {
     });
     load();
   };
+
+  if (!authChecked) {
+    return (
+      <div className="max-w-md mx-auto px-4 py-16 text-center text-sm text-slate-500">
+        Checking admin session...
+      </div>
+    );
+  }
+
+  if (!authenticated) {
+    return (
+      <div className="max-w-md mx-auto px-4 py-16">
+        <div className="bg-white rounded-xl border border-slate-200 p-6 shadow-sm">
+          <h1 className="text-xl font-bold text-slate-900">Admin Sign In</h1>
+          <p className="text-xs text-slate-500 mt-1 mb-5">
+            Enter your admin password to access the data pipeline and AI extraction tools.
+          </p>
+          <form onSubmit={handleLogin} className="space-y-3">
+            <input
+              type="password"
+              required
+              value={password}
+              onChange={(e) => setPassword(e.target.value)}
+              placeholder="Admin password"
+              className="w-full h-10 px-3 rounded-lg border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-brand/30 focus:border-brand"
+            />
+            {authError && <div className="text-xs text-rose-600">{authError}</div>}
+            <button
+              type="submit"
+              disabled={loggingIn}
+              className="w-full h-10 rounded-lg bg-brand hover:bg-brand-dark text-white text-sm font-semibold transition-colors disabled:opacity-60"
+            >
+              {loggingIn ? "Signing in..." : "Sign In"}
+            </button>
+          </form>
+        </div>
+      </div>
+    );
+  }
 
   return (
     <div className="max-w-6xl mx-auto px-4 py-8">
@@ -61,9 +152,17 @@ export default function AdminPage() {
             enriches college profiles at scale.
           </p>
         </div>
-        <div className="text-xs text-slate-400 bg-white border border-slate-200 rounded-lg px-3 py-2">
-          <span className="font-semibold text-slate-600">Workflow:</span> paste college website URL →
-          AI extracts courses/fees/seats → review confidence → apply
+        <div className="flex items-center gap-2">
+          <div className="text-xs text-slate-400 bg-white border border-slate-200 rounded-lg px-3 py-2">
+            <span className="font-semibold text-slate-600">Workflow:</span> paste college website URL →
+            AI extracts courses/fees/seats → review confidence → apply
+          </div>
+          <button
+            onClick={handleLogout}
+            className="text-xs font-semibold text-slate-600 hover:text-rose-600 bg-white border border-slate-200 rounded-lg px-3 py-2 transition-colors"
+          >
+            Sign out
+          </button>
         </div>
       </div>
 
